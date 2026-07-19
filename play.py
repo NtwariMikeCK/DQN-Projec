@@ -3,6 +3,7 @@ play.py
 
 Loads a trained DQN model and watches it play an Atari game.
 """
+import utils.session
 import time
 import gymnasium as gym
 import ale_py
